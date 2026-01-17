@@ -1,0 +1,23 @@
+body {
+    padding-top: 70px;
+    font-family: Arial, sans-serif;
+}
+
+.hero-section {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    background-color: #e2e269;
+}
+
+.section {
+    padding: 60px 0;
+}
+
+.footer {
+    background-color: #f01293;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 15px;
+}
+
